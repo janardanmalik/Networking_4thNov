@@ -54,7 +54,7 @@ export default function Component() {
 
     try {
       // Replace this URL with your Google Apps Script Web App URL
-      const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec"
+      const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycby8Z6fky-xH8eBfpEPU2o56CBnNaAdOBzYsbB9PPaNbVpxR8XEYN3BpXCHzrnjnt6Egww/exec"
 
       const response = await fetch(GOOGLE_SCRIPT_URL, {
         method: "POST",
