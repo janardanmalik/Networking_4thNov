@@ -91,7 +91,7 @@ export default function Component() {
             </div>
             <h2 className="text-2xl font-bold text-gray-900 mb-2">Registration Successful!</h2>
             <p className="text-gray-600 mb-4">
-              Thank you for registering for our networking event. We'll send you event details and updates via email.
+              Thank you for registering for the NIA (Network in Action) event. We'll send you event details and updates via email.
             </p>
             <Badge variant="secondary" className="mb-4 bg-blue-600 text-white">
               Confirmation sent to {formData.email}
@@ -120,16 +120,16 @@ export default function Component() {
             </div>
           </div>
           <h1 className="text-4xl font-bold text-gray-900 mb-2">Network in Action</h1>
-          <h2 className="text-2xl font-semibold text-blue-600 mb-4">Founders</h2>
+          <h2 className="text-2xl font-semibold text-blue-600 mb-4">NIA</h2>
           <p className="text-xl text-gray-600 mb-6">Building Business Through Relationships</p>
           <div className="flex justify-center gap-8 text-sm text-gray-600 bg-white p-4 rounded-lg shadow-md max-w-md mx-auto">
             <div className="flex items-center gap-2">
               <Calendar className="h-5 w-5 text-blue-600" />
-              <span className="font-medium">2nd September 2024</span>
+              <span className="font-medium">4th November 2025, 3pm - 5pm</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin className="h-5 w-5 text-blue-600" />
-              <span className="font-medium">Wyndham Hotel, Phase 11, Mohali</span>
+              <span className="font-medium">Hyatt Regency Chandigarh<br/>Adjacent to Elante Mall<br/>Industrial Area Phase 1</span>
             </div>
           </div>
         </div>
@@ -137,8 +137,8 @@ export default function Component() {
         {/* Registration Form */}
         <Card className="shadow-xl">
           <CardHeader className="bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-t-lg">
-            <CardTitle className="text-2xl">Member Registration</CardTitle>
-            <CardDescription className="text-blue-100">Join the Network in Action Founders meeting</CardDescription>
+            <CardTitle className="text-2xl">NIA Event Registration</CardTitle>
+            <CardDescription className="text-blue-100">Join the Network in Action (NIA) event on November 4th, 2025</CardDescription>
           </CardHeader>
           <CardContent className="p-6">
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -292,8 +292,8 @@ export default function Component() {
               <img src="/images/nia-logo.png" alt="NIA Logo" className="h-8 w-8 rounded-full" />
               <span className="text-lg font-bold text-gray-900">Network in Action</span>
             </div>
-            <p className="text-sm text-gray-600 mb-2">Building Business Through Relationships Since 1991</p>
-            <p className="text-xs text-gray-500">Founders • Mohali • Punjab</p>
+            <p className="text-sm text-gray-600 mb-2">Building Business Through Relationships</p>
+            <p className="text-xs text-gray-500">NIA • Chandigarh • November 4th, 2025</p>
           </div>
         </div>
       </div>
